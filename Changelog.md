@@ -1,5 +1,33 @@
 Entware syncing with OpenWRT trunk once per month. Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
+### Marth 2013
+***
+
+* [automatic 0.8.3-1](https://github.com/1100101/Automatic),
+* [avrdude 6.0.1-1](http://www.nongnu.org/avrdude/),
+* [balance 3.56-1](https://www.inlab.de/balance.html),
+* bind 9.9.4-1a,
+* bip 0.8.9-2,
+* curl 7.34.0-1c,
+* [daemonize 1.7.4-1](http://software.clapper.org/daemonize/),
+* [dialog 1.2-20140112-1](http://hightek.org/dialog/),
+* genl-legacy 2.6.39-1,
+* ip-legacy 2.6.39-1, for some devices with ancient kernel,
+* libcurl 7.34.0-1c,
+* [libpam 1.1.8-3](http://en.wikipedia.org/wiki/Pluggable_authentication_module),
+* [libqrencode 3.4.3-1](http://fukuchi.org/works/qrencode/),
+* lighttpd 1.4.32-1a,
+* [mini-snmpd 1.2b-7](http://members.aon.at/linuxfreak/linux/mini_snmpd.html),
+* [ppp 2.4.5-10](https://ppp.samba.org/),
+* rtorrent 0.9.3-git-2,
+* [ser2net 2.9.1-1](http://ser2net.sourceforge.net/),
+* [sysstat 9.0.6-1](http://sebastien.godard.pagesperso-orange.fr/),
+* tc-legacy 2.6.39-1,
+* terminfo 5.9-1a,
+* [v4l-utils 0.8.6-2](http://people.atrpms.net/~hdegoede/),
+* [xawtv 3.103-1](https://www.kraxel.org/blog/linux/xawtv/),
+* [xl2tpd 1.3.1-1](https://www.xelerance.com/services/software/xl2tpd/),
+* [yamdi 1.9-1](http://yamdi.sourceforge.net/).
 
 ### December 2013
 ***

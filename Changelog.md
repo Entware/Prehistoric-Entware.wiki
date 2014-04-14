@@ -4,6 +4,9 @@ Entware syncing with OpenWRT trunk once per month. Here is a list of upgraded pa
 ### December 2013
 ***
 
+Entware now available for Zyxel Keenetic I routers, where `/opt` folder was added.
+Tomato Shibby firmware now includes our installation script with no any Tomato-specified modifications.
+
 * 25volt 1.0.5, reworked, now with APC and Powercom UPS support.
 * angband 3.5.0,
 * asterisk18 1.8.25.0,

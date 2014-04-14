@@ -1,6 +1,6 @@
 Entware syncing with OpenWRT trunk once per month. Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
-### Marth 2013
+### Mart 2013
 ***
 
 * [automatic 0.8.3](https://github.com/1100101/Automatic),

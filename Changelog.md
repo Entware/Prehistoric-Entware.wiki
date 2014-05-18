@@ -12,6 +12,9 @@ To be continued.
 
 A hude update. Project was moved to Github, binaries to [it's own hosting](http://entware.wl500g.info/binaries/). After `opkg update && opkg upgrade` package manager will be pointed to use new hosting. If you experienced some troubles with that, please refer [FAQ](https://github.com/Entware/entware/wiki/FAQ#q-where-is-all-packages-gone-only-a-dozen-are-available).
 
+Glib2 was updated, so mpd, castget, libsoup, i2c-tools updated is unfreezed.
+Opensips was deleted [in favor of kamailio](https://github.com/Entware/openwrt-telephony/commit/2d3a640a9b65c70667dd5253e11bf185d40f0f32). 
+
 * 3proxy 0.7-devel-1,
 * accel-ppp 1.8.0-beta-20140401-1,
 * agetty 2.24.1-1,

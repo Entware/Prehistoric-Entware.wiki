@@ -2,9 +2,10 @@
 
 First, prepare a standard linux environment, on Debian based distro install following packages:
 ```
-$ sudo apt-get install autoconf automake bash bison bzip2 cvs diffutils file flex g++ gawk \
-gettext git-core gperf groff-base libexpat1-dev libncurses-dev libssl-dev libtool libslang2 \
-libxml-parser-perl make patch perl python ruby sed shtool subversion tar texinfo unzip zlib1g zlib1g-dev
+$ sudo apt-get install autoconf automake bash bison bzip2 cvs diffutils file flex g++ \
+gawk gettext git-core gperf groff-base libexpat1-dev libncurses-dev libssl-dev libtool \
+libslang2 libxml-parser-perl make patch perl python ruby sed shtool subversion tar \
+texinfo unzip zlib1g zlib1g-dev
 
 ```
 On a amd64 platform `gcc-multilib` package is also needed. Then copy this project and prepare Buildroot environment:

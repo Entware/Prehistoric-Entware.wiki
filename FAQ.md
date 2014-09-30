@@ -24,11 +24,21 @@ We has moved binary packages from Googlecode to our own hosting, after running `
 ### Q: Which platforms are supported? 
 
 **A:**
-At this moment (may 2014) two feeds available: [entware](http://entware.wl500g.info/binaries/entware/) — for MIPSEL hard-float based devices and [mipselsf](http://entware.wl500g.info/binaries/mipselsf/) — for MIPSEL soft-float based devices. Both are MIPS R1 compatible. ARM feed is on the way.
+Two feeds are available: [entware](http://entware.wl500g.info/binaries/entware/) — for MIPSEL hard-float based devices and [mipselsf](http://entware.wl500g.info/binaries/mipselsf/) — for MIPSEL soft-float based devices. Both are MIPS R1 compatible.
 
 Mipselsf also can be used on hard-float based platforms, as long as most well known MIPS SoC's has no full-blown FPU unit, floating point calculations can be executed [twice faster](https://docs.google.com/spreadsheets/d/1c3KcAHD_coXIoegHghp893aKZgzRlA664N4JMFm45Go/edit#gid=1896597004) by switching to mipselsf feed. But who cares:) 
 
 ***
+
+
+### Q: Where is ARM feed? 
+
+**A:**
+No ARM feed at all. Please, leave behind all uClibc limitation and\or minimalistic packages content, use full blown Debian with it's 35000+ packages. Raspberry Pi users (single core ARM v6 @700MHz, 512MB RAM) using Debian, WD My Book Live (single core PowerPC @800MHz, 256MB RAM) using it. The cheapest of ARM-based Asus RT-N18 got dual-core ARM v7 @800MHz and 256MB RAM. Use Debian. 
+
+
+***
+
 
 ### Q: My favorite  package was updated, I want previous version back!
 

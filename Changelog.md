@@ -1,6 +1,25 @@
 Entware syncing with OpenWRT trunk once per month. Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
-### June 2014
+### July, 2014
+***
+
+* bfgminer 4.4.0-1,
+* bitforce-firmware-flash 4.4.0-1,
+* bochs 2.6.6-1,
+* daemonize 1.7.5-1,
+* dropbox-uploader 0.14-1,
+* duo_unix 1.9.11-1,
+* findutils 4.5.14-1 (now with locate binaries),
+* libsodium 0.6.1-1,
+* oscam 1.20-r9811-1,
+* python-cups 1.9.67-1,
+* python-dropbox 2.1.0-1,
+* python-onedrive 14.06.3-1,
+* weave-minimal 1.5-1 was deleted,
+* whois 5.1.4-1.
+
+
+### June, 2014
 ***
 
 OpenWRT devs [moved](https://github.com/openwrt/packages) 40+ packages to Github and [dropped](https://dev.openwrt.org/changeset/41063/) other 1000+. Some packages on Github was (blindly!) updated which causes too many bugs. We have to skip our next monthly update to wait while this major changes will be finished. 
@@ -38,7 +57,7 @@ OpenWRT devs [moved](https://github.com/openwrt/packages) 40+ packages to Github
 * xupnpd 399-1.
 
 
-### May 2014
+### May, 2014
 ***
 
 A new revision of toolchain with runtime fallback eventfd2->eventfd syscalls and other new features. Full changelog is [here](https://code.google.com/p/wl500g/source/list) (see r5310-r5447 changes).
@@ -102,7 +121,7 @@ A new revision of toolchain with runtime fallback eventfd2->eventfd syscalls and
 * xmail 1.27-1,
 * zabbix 2.2.2-1.
 
-### April 2014
+### April, 2014
 ***
 
 A hude update. Project was moved to Github, binaries to [it's own hosting](http://entware.wl500g.info/binaries/). After `opkg update && opkg upgrade` package manager will be pointed to use new hosting. If you experienced some troubles with that, please refer [FAQ](https://github.com/Entware/entware/wiki/FAQ#q-where-is-all-packages-gone-only-a-dozen-are-available).
@@ -215,7 +234,7 @@ Opensips was deleted [in favor of kamailio](https://github.com/Entware/openwrt-t
 * zip 2.32-2,
 * zsh 5.0.2-2
 
-### March 2014
+### March, 2014
 ***
 
 * [automatic 0.8.3](https://github.com/1100101/Automatic),
@@ -244,7 +263,7 @@ Opensips was deleted [in favor of kamailio](https://github.com/Entware/openwrt-t
 * [xl2tpd 1.3.1](https://www.xelerance.com/services/software/xl2tpd/),
 * [yamdi 1.9](http://yamdi.sourceforge.net/).
 
-### December 2013
+### December, 2013
 ***
 
 Entware now available for Zyxel Keenetic I routers, where `/opt` folder was added.
@@ -308,7 +327,7 @@ Tomato Shibby firmware now includes our installation script with no any Tomato-s
 * xupnpd 395,
 * znc 1.2.
 
-### October 2013
+### October, 2013
 ***
 
 * accel-ppp 1.8.0 last rev,
@@ -343,7 +362,7 @@ Tomato Shibby firmware now includes our installation script with no any Tomato-s
 
 Packages with (*) mark will be keep updated only on releases, no more SVN/GIT revisions anymore.
 
-### September 2013
+### September, 2013
 ***
 
 Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgrade`.
@@ -398,7 +417,7 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * [wview](http://www.wviewweather.com/) 5.20.2,
 * [xpdf](http://www.foolabs.com/xpdf/) 3.03.
 
-### July 2013
+### July, 2013
 ***
 
 * alsa 1.0.27.2,
@@ -440,7 +459,7 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * whois 5.0.26,
 * xupnpd r387.
 
-### May 2013
+### May, 2013
 ***
 
 * aria2 1.17.1,
@@ -460,7 +479,7 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * strongswan 5.0.4,
 * uqmi 20130510.
 
-### April 2013
+### April, 2013
 ***
 
 * aria2 1.17.0,
@@ -499,7 +518,7 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * [weave-minimal](https://github.com/posativ/weave-minimal) 0.19.0,
 * whois 5.0.24.
 
-### Mart 2013
+### Mart, 2013
 ***
 
 * aria2 1.16.5,
@@ -528,7 +547,7 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * whois 5.0.22,
 * xupnpd last rev.
 
-### February 2013
+### February, 2013
 ***
 
 * [afpfs-ng](https://sites.google.com/site/alexthepuffin/home) 0.8.1,
@@ -561,7 +580,7 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * [tvheadend](https://tvheadend.org/) 3.5-20130222,
 * [udpxy](http://www.udpxy.com/) 1.0.21 with IPTV-stream recording utility.
 
-### January 2013
+### January, 2013
 ***
 
 libjpeg was replaced by [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) fork. 
@@ -607,7 +626,7 @@ According to last year statistics, there is one new Entware installation by ever
 * znc 1.0,
 * zsh 5.0.2.
 
-### December 2012
+### December, 2012
 ***
 
 * aria2 1.16.0,
@@ -631,7 +650,7 @@ According to last year statistics, there is one new Entware installation by ever
 * xupnpd r358,
 * [xz utils](http://tukaani.org/xz/) 5.0.4.
 
-### November 2012
+### November, 2012
 ***
 
 * accel-pppd 1.7.2,
@@ -668,7 +687,7 @@ According to last year statistics, there is one new Entware installation by ever
 * whois 5.0.20,
 * xupnpd r327.
 
-### October 2012
+### October, 2012
 ***
 
 Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to lly, theMIROn and GCC dev community). New OpenSSL [patch](http://patchwork.openwrt.org/patch/2656/) for assembler acceleration on MIPS devices.
@@ -715,7 +734,7 @@ Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to
 * whois 5.0.19,
 * xupnpd r317.
 
-### September 2012
+### September, 2012
 ***
 
 * [asterisk-gui](https://wiki.asterisk.org/wiki/display/AST/Asterisk+GUI) 2.1.0-rc1,
@@ -761,7 +780,7 @@ Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to
 * [usbreset](http://marc.info/?l=linux-usb-users&m=116827193506484&w=2) 0.2,
 * [znc](http://znc.in/) 0.206.
 
-### August 2012
+### August, 2012
 ***
 
 * accel-pppd 1.7.1,
@@ -783,7 +802,7 @@ Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to
 * whois 5.0.18,
 * xupnpd last rev.
 
-### July 2012
+### July, 2012
 ***
 
 Sync with OpenWRT trunk, over 350 packages was updated (zabbix, agetty, aria2, asterisk18, coreutils,
@@ -799,7 +818,7 @@ e2fsprogs, git, libusb, lsof, nginx, shadow utils, tor, transmission and other).
 
 Compilation opt flag has changed from (-Os) to (-O2).
 
-### June 2012
+### June, 2012
 ***
 
 * Sync with OpenWRT trunk (r32017).

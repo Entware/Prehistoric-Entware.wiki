@@ -34,7 +34,7 @@ Mipselsf also can be used on hard-float based platforms, as long as most well kn
 ### Q: Where is ARM feed? 
 
 **A:**
-No ARM feed at all. Please, leave behind all uClibc limitation and\or minimalistic packages content, use full blown Debian with it's 35000+ packages. Raspberry Pi users (single core ARM v6 @700MHz, 512MB RAM) using Debian, WD My Book Live (single core PowerPC @800MHz, 256MB RAM) using it. The cheapest of ARM-based Asus RT-N18 got dual-core ARM v7 @800MHz and 256MB RAM. Use Debian. 
+No ARM feed at all. Please, leave behind all uClibc limitation and\or minimalistic packages content, use full blown Debian with it's 35000+ packages. Raspberry Pi users (ARM v6 @700MHz, 512MB RAM) using Debian, WD My Book Live (PowerPC @800MHz, 256MB RAM) using it. The cheapest of ARM-based Asus RT-N18  ARM v7 @800MHz and 256MB RAM. Use full-blown Linux distro. 
 
 
 ***

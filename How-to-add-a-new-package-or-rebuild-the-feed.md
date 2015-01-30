@@ -24,7 +24,7 @@ Note that instead of just building one specific package, you can try to build al
 ```
 make package/compile
 ```
-If you can build some packages but the full build fails, it might be because of various reasons including incompatible changes to the underlying package.  You can tell make to build only the packages in the feed that are buildable by ignoring the errors:
+If you can build some packages but the full build fails, it might be because of incompatible changes to the underlying package.  If you are sure that is the issue, and your tooling is set up properly, you can tell _make_ to build only the packages in the feed that are buildable by ignoring the errors:
 ```
 make package/compile -i
 ```

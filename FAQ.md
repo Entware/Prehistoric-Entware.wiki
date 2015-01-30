@@ -16,7 +16,7 @@ We started Entware for several reasons, mainly:
 ### Q: Where is all packages gone? Only a dozen are available. 
 
 **A:**
-We has moved binary packages from Googlecode to our own hosting, after running `opkg update && opkg upgrade` you will be redirected to new hosting automagically. If you don't wan to run `opkg upgrade` for some reasons, please edit `/opt/etc/opkg.conf` using [this one](http://entware.wl500g.info/binaries/entware/installer/opkg.conf) as an example.
+We have moved binary packages from Googlecode to our own hosting, after running `opkg update && opkg upgrade` you will be redirected to new hosting automagically. If you don't wan to run `opkg upgrade` for some reasons, please edit `/opt/etc/opkg.conf` using [this one](http://entware.wl500g.info/binaries/entware/installer/opkg.conf) as an example.
 
 ***
 

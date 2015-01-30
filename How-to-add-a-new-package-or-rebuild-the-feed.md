@@ -1,4 +1,4 @@
-# How to add a new package
+# How to add a new package or rebuild the feed
 
 First, prepare a standard linux environment, on Debian based distro install following packages:
 ```

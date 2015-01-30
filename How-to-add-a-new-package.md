@@ -14,4 +14,19 @@ git clone https://github.com/Entware/entware.git
 cd entware
 make
 ```
-The full OpenWRT Buildroot environment will be prepared with necessary fixes. From no on, please refer [OpenWRT Buildroot documentation](http://wiki.openwrt.org/about/toolchain).
+The about execution full OpenWRT Buildroot environment will be prepared with necessary fixes.  Next, build the packages by issuing running make in openwrt_trunk.
+```
+cd ../openwrt_trunk
+make package/{package name}/compile
+```
+The output location for the binaries is `openwrt_trunk/bin/entware/packages`.
+Note that instead of just building one specific package, you can try to build all of the packages in the feed , by not providing the name of any specific packages (will take a few hours to build):
+```
+make package/compile
+```
+If you can build some packages but the full build fails, it might be because of various reasons including incompatible changes to the underlying package.  You can tell make to build only the packages in the feed that are buildable by ignoring the errors:
+```
+make package/compile -i
+```
+
+From more detialed information, please refer to [OpenWRT Buildroot documentation](http://wiki.openwrt.org/about/toolchain).

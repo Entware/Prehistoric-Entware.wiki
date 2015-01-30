@@ -12,6 +12,9 @@ No.  Please search (google, etc) or contact the maintainers of your router's fir
 
 This project publishes compiled binaries for users, so you don't have to build anything. 
 
+***
+
+
 ### Q: There is a well known Optware repo, is this another copy of Optware?
 
 **A:**
@@ -20,6 +23,7 @@ No, currently Entware is considered to be a different project than Optware, even
 * To add some kernel 2.6 features, not available for Optware (where very old toolchain gcc 4.1.1 + uClibc 0.9.28 is used). Optware is incompatible with modern software needs, such as posix_memalign\posix_fallocate\epoll and etc.
 * To add [new packages](https://github.com/Entware/rtndev), which was not available before. 
 * Optware feeds seem to have been abandoned as the repository (http://ipkg.nslu2-linux.org/feeds/) haven't had an update in a few years.
+
 ***
 
 ### Q: Where have all packages gone? Only a dozen seem to be available. 

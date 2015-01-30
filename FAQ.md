@@ -10,7 +10,7 @@ No.  Please search (google, etc) or contact the maintainers of your router's fir
 Shibby TomatoUSB: https://gist.github.com/dferg/833aade513965d78b43d
 AsusWRT-Merlin: https://github.com/RMerl/asuswrt-merlin/wiki/Entware
 
-This project publishes compiled binaries for users.  This code repo is for contributors who want to improve the Entware binaries.
+This project publishes compiled binaries for users, so you don't have to build anything. 
 
 ### Q: There is a well known Optware repo, is this another copy of Optware?
 

@@ -17,7 +17,7 @@ The about execution full OpenWRT Buildroot environment will be prepared with nec
 cd ../openwrt_trunk
 make package/{package path/name}/compile
 ```
-For example, to rebuild OpenVPN, use `make package/network/services/openvpn/compile` .  This command results in build of the three variations of OpenVPN (nossl, openssl, polarssl) and all of the underlying packages that it depends on.
+For example, to rebuild OpenVPN, use `make package/network/services/openvpn/compile` .  This command results in build of the three variations of OpenVPN (nossl, openssl, polarssl) and all of the underlying packages that they depend on.
 
 The output location for the binaries is `openwrt_trunk/bin/entware/packages`.
 Note that instead of just building one specific package, you can try to build all of the packages in the feed , by not providing the name of any specific packages (will take a few hours to build):

@@ -1,5 +1,3 @@
-# How to add a new package or rebuild the feed
-
 First, prepare a standard linux environment, on Debian based distro install following packages:
 ```
 $ sudo apt-get install autoconf automake bash bison bzip2 cvs diffutils file flex g++ \

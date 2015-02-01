@@ -6,9 +6,7 @@ These FAQ are designed to provide a better understanding of Entware. It provides
 ### Q: I read somewhere that I need to install Entware to add feature X to my router.  Do I need to rebuild anything from this Git repository? ###
 
 **A:**
-No.  Please search (google, etc) or contact the maintainers of your router's firmware for instructions on how to install and setup Entware on your router. For example, the following are some of the instructions on how to install and benefit from Entware:
-* Shibby TomatoUSB: https://gist.github.com/dferg/833aade513965d78b43d
-* AsusWRT-Merlin: https://github.com/RMerl/asuswrt-merlin/wiki/Entware
+No.  Please search (google, etc) or contact the maintainers of your router's firmware for instructions on how to install and setup Entware on your router. Some of the more popular setups are listed in the USB-Storage-setup page of this wiki.
 
 This project publishes compiled binaries for users, so you don't have to build anything. 
 

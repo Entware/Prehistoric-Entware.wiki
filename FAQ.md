@@ -45,7 +45,7 @@ Mipselsf also can be used on hard-float based platforms, as long as most well-kn
 ### Q: Where is the ARM feed? 
 
 **A:**
-There is no Entware ARM feed at all. Please use full blown Debian with it's 35000+ packages instead of using dealing with uClibc limitations and\or minimalistic package contents.  Raspberry Pi users (ARM v6 @700MHz, 512MB RAM) are using Debian, and WD My Book Live (PowerPC @800MHz, 256MB RAM) is using it as well. Note that the cheapest ARM-based Asus router is RT-N18 which has an ARM v7 @800MHz processor and 256MB of RAM. Use full-blown Linux distro.
+The ARM feed is available as [separate fork](https://github.com/zyxmon/entware-arm).
 
 
 ***

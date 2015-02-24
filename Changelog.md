@@ -1,6 +1,6 @@
 Entware syncing with OpenWRT trunk once per month. Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
-### January, 2015
+### February, 2015
 ***
 
 * accel-ppp 1.9.0-1,

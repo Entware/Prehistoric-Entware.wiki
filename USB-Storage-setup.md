@@ -40,7 +40,7 @@ cat << EOF > /usr/local/sbin/pre-shutdown
 #! /bin/sh
 /opt/etc/init.d/rc.unslung stop
 sleep 10s
-for i in `cat /proc/mounts | awk '/ext3/{print($1)}'` ; do
+for i in `cat /proc/mounts | awk '$3 ~ /ext[23]/ {print($1)}'` ; do
   mount -oremount,ro $i
 done
 EOF
@@ -78,7 +78,7 @@ and this one to `Run before unmounting` box:
 #!/bin/sh
 /opt/etc/init.d/rc.unslung stop
 sleep 15
-for i in `cat /proc/mounts | awk '/ext3/{print($1)}'` ; do
+for i in `cat /proc/mounts | awk '$3 ~ /ext[23]/ {print($1)}'` ; do
   mount -o remount,ro $i
 done
 ```
@@ -86,7 +86,7 @@ and click `Save` button. Now go to `Administration > Scripts > Init` page, enter
 ```
 echo "LABEL=MYPART /opt ext3 defaults 1 1" >> /etc/fstab
 ```
-and click `Save` button. Reboot router and install Entware.
+and click `Save` button. Reboot router and install Entware. Specify ext2 if you are using that.
 
 ### DD-WRT firmware
 Go to `Services > USB` WebUI page and enable following options:

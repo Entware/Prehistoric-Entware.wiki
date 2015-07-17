@@ -56,17 +56,15 @@ The ARM feed is available as [separate fork](https://github.com/zyxmon/entware-a
 ### Q: My favorite  package was updated, I want the previous version back!
 
 **A:**
-There is a [huge archive](http://entware.wl500g.info/binaries/entware/archive/) of packages which you can roll back to. First, uninstall the new version of the package (duo_unix in example):
+There is a [huge archive](http://entware.wl500g.info/binaries/entware/archive/) of packages which you can roll back to:
 ```
-opkg remove duo_unix
+cd /opt/tmp
+wget http://entware.wl500g.info/binaries/mipselsf/archive/mc_4.8.10-1_mipselsf.ipk
+opkg --force-downgrade install ./mc_4.8.10-1_mipselsf.ipk
 ```
-Then install the previous version:
+You may disable automatic update for chosen package by:
 ```
-opkg install http://entware.wl500g.info/binaries/entware/archive/duo_unix_1.9.6-1_entware.ipk
-```
-To prevent upgrade the next time that _opkg upgrade_ is run, disable automatic update by:
-```
-opkg hold duo_unix
+opkg hold mc
 ```
 ***
 

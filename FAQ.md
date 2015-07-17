@@ -39,6 +39,8 @@ Two feeds are available: [entware](http://entware.wl500g.info/binaries/entware/)
 
 Mipselsf also can be used on hard-float based platforms, as long as most well-known MIPS SoC's have no full-blown FPU unit, floating point calculations can be executed [twice faster](https://docs.google.com/spreadsheets/d/1c3KcAHD_coXIoegHghp893aKZgzRlA664N4JMFm45Go/edit#gid=1896597004) by switching to mipselsf feed. But who cares:) 
 
+Entware packages will not work on ancient linux 2.4 kernel based firmwares, because Entware's uClibc uses kernel 2.6 syscalls. 
+
 ***
 
 

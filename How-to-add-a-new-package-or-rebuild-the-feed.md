@@ -6,7 +6,7 @@ libslang2 libxml-parser-perl make patch perl python ruby sed shtool subversion t
 texinfo unzip zlib1g zlib1g-dev
 
 ```
-On a amd64 platform `gcc-multilib` package is also needed. Then copy this project and prepare Buildroot environment:
+On some amd64 systems `gcc-multilib` package is also needed. Then clone this project and prepare Buildroot environment:
 ```
 git clone https://github.com/Entware/entware.git
 cd entware
@@ -17,9 +17,9 @@ The about execution full OpenWRT Buildroot environment will be prepared with nec
 cd ../openwrt_trunk
 make package/{package path/name}/compile
 ```
-For example, to rebuild OpenVPN, use `make package/network/services/openvpn/compile` .  This command results in build of the three variations of OpenVPN (nossl, openssl, polarssl) and all of the underlying packages that they depend on.
+For example, to rebuild OpenVPN, use `make package/openvpn/compile` .  This command results in build of the three variations of OpenVPN (nossl, openssl, polarssl) and all of the underlying packages that they depend on.
 
-The output location for the binaries is `openwrt_trunk/bin/entware/packages`.
+The output location for the binaries is `openwrt_trunk/bin/entware`.
 Note that instead of just building one specific package, you can try to build all of the packages in the feed, by not providing the name of any specific packages (will take a few hours to build):
 ```
 make package/compile

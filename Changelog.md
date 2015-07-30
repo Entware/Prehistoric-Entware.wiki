@@ -4,7 +4,7 @@ Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
 ***
 
-Past two months of OpenWrt [packages](https://github.com/openwrt/packages) feed development included.  All packages from abandoned [oldpackages](https://dev.openwrt.org/browser/packages) feed was updated. Toolchain libraries libraries synced with [upstream](https://github.com/wl500g/toolchain). Bunch of unused libs and python packages deleted. Some FTN and hardware specific soft (including FIDO soft suit, old USB relays utilities, etc) removed too.
+Past two months of OpenWrt [packages](https://github.com/openwrt/packages) feed development included.  All packages from abandoned [oldpackages](https://dev.openwrt.org/browser/packages) feed was updated, a toolchain libraries synced with [upstream](https://github.com/wl500g/toolchain). Bunch of unused libs and python packages deleted, some FTN and hardware specific soft (including FIDO soft suit, old USB relays utilities, etc) removed too.
 
 * angband 4.0.1-1,
 * asterisk11 11.18.0-3, asterisk11-chan-motif was deleted,

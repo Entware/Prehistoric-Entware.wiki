@@ -151,7 +151,7 @@ Past two months of OpenWrt [packages](https://github.com/openwrt/packages) feed 
 * openswan 2.6.43-1,
 * openvpn-* 2.3.7-1,
 * oscam 1.20-r10899-1,
-* perl 5.22.0-0, new modules: , perl-encode-locale 1.05-1, perl-file-listing 6.04-1, perl-html-form 6.03-1, perl-http-cookies 6.01-1, perl-http-daemon 6.01-1, perl-http-date 6.02-1, perl-http-message 6.06-1, perl-http-negotiate 6.01-1, perl-http-server-simple 0.50-1, perl-io-html 1.001-1, perl-lwp-mediatypes 6.02-1, perl-net-http 6.09-1, perl-sub-uplevel 0.25-1, perl-test-warn 0.30-1, perl-www-robotrules 6.02-1,
+* perl 5.22.0-0, new modules: perl-encode-locale 1.05-1, perl-file-listing 6.04-1, perl-html-form 6.03-1, perl-http-cookies 6.01-1, perl-http-daemon 6.01-1, perl-http-date 6.02-1, perl-http-message 6.06-1, perl-http-negotiate 6.01-1, perl-http-server-simple 0.50-1, perl-io-html 1.001-1, perl-lwp-mediatypes 6.02-1, perl-net-http 6.09-1, perl-sub-uplevel 0.25-1, perl-test-warn 0.30-1, perl-www-robotrules 6.02-1,
 * php-pear-* was deleted,
 * php5 5.6.10-1 with php5-mod-opcache module,
 * postfix 3.0.1-2,

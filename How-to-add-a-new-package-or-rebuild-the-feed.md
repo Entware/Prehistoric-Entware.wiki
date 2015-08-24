@@ -29,4 +29,4 @@ If you can build some packages but the full build fails, it might be because of 
 make package/compile -i
 ```
 
-From more detialed information, please refer to [OpenWRT Buildroot documentation](http://wiki.openwrt.org/about/toolchain).
+For more detalied informations, please refer to [OpenWRT Buildroot documentation](http://wiki.openwrt.org/about/toolchain).

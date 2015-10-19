@@ -3,7 +3,7 @@ First, prepare a standard linux environment, on Debian based distro install foll
 $ sudo apt-get install autoconf automake bash bison bzip2 cvs diffutils file flex g++ \
 gawk gettext git-core gperf groff-base libexpat1-dev libncurses-dev libssl-dev libtool \
 libslang2 libxml-parser-perl make patch perl python ruby sed shtool subversion tar \
-texinfo unzip zlib1g zlib1g-dev
+texinfo unzip zlib1g zlib1g-dev xz-utils
 
 ```
 On some amd64 systems `gcc-multilib` package is also needed. Then clone this project and prepare Buildroot environment:

@@ -1,5 +1,13 @@
 Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
+### November, 2015
+
+***
+
+MIPSEL, ARM5, ARM7 and x86 feeds was merged into one project — [Entware-ng](https://github.com/Entware-ng/Entware-ng). 
+Further development of Entware will be continued there. 
+
+
 ### September, 2015
 
 ***

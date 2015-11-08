@@ -4,9 +4,9 @@ Here is a list of upgraded packages, a new ones are highlighted by hyper link.
 
 ***
 
-MIPSEL, ARM5, ARM7 and x86 feeds was merged into one project — [Entware-ng](https://github.com/Entware-ng/Entware-ng). Further development of Entware will be continued there. This is a last changelog record for Entware.
+MIPSEL, ARM5, ARM7 and x86 feeds was merged into one project — [Entware-ng](https://github.com/Entware-ng/Entware-ng). Further development of Entware will be continued there. 
 
-Here is the differences between Entware and Entware-ng:
+This is a last changelog record here, it's the differences between Entware and Entware-ng:
 
 * bird 1.5.0-1,
 * cpio 2.11-1a,

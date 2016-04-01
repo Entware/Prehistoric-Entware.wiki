@@ -27,7 +27,7 @@ No, currently Entware is considered to be a different project than Optware, even
 ### Q: Where have all packages gone? Only a dozen seem to be available. 
 
 **A:**
-We have moved the binary packages from Googlecode to our own hosting, after running `opkg update && opkg upgrade` you will be redirected to new hosting automagically. If you don't want to run `opkg upgrade` for some reasons, please edit `/opt/etc/opkg.conf` using [this one](http://entware.wl500g.info/binaries/entware/installer/opkg.conf) as an example.
+We have moved the binary packages from Googlecode to our own hosting, after running `opkg update && opkg upgrade` you will be redirected to new hosting automagically. If you don't want to run `opkg upgrade` for some reasons, please edit `/opt/etc/opkg.conf` using [this one](http://old.entware.net/binaries/entware/installer/opkg.conf) as an example.
 
 ***
 
@@ -35,7 +35,7 @@ We have moved the binary packages from Googlecode to our own hosting, after runn
 ### Q: Which platforms are supported? 
 
 **A:**
-Two feeds are available: [entware](http://entware.wl500g.info/binaries/entware/) — for MIPSEL hard-float based devices and [mipselsf](http://entware.wl500g.info/binaries/mipselsf/) — for MIPSEL soft-float based devices. Both are MIPS R1 compatible.
+Two feeds are available: [entware](http://old.entware.net/binaries/entware/) — for MIPSEL hard-float based devices and [mipselsf](http://old.entware.net/binaries/mipselsf/) — for MIPSEL soft-float based devices. Both are MIPS R1 compatible.
 
 Mipselsf also can be used on hard-float based platforms, as long as most well-known MIPS SoC's have no full-blown FPU unit, floating point calculations can be executed [twice faster](https://docs.google.com/spreadsheets/d/1c3KcAHD_coXIoegHghp893aKZgzRlA664N4JMFm45Go/edit#gid=1896597004) by switching to mipselsf feed. But who cares:) 
 
@@ -56,10 +56,10 @@ The ARM feed is available as [separate fork](https://github.com/zyxmon/entware-a
 ### Q: My favorite  package was updated, I want the previous version back!
 
 **A:**
-There is a [huge archive](http://entware.wl500g.info/binaries/entware/archive/) of packages which you can roll back to:
+There is a [huge archive](http://old.entware.net/binaries/entware/archive/) of packages which you can roll back to:
 ```
 cd /opt/tmp
-wget http://entware.wl500g.info/binaries/mipselsf/archive/mc_4.8.10-1_mipselsf.ipk
+wget http://old.entware.net/binaries/mipselsf/archive/mc_4.8.10-1_mipselsf.ipk
 opkg --force-downgrade install ./mc_4.8.10-1_mipselsf.ipk
 ```
 You may disable automatic update for chosen package by:

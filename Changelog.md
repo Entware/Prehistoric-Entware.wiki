@@ -1,8 +1,9 @@
 Here is a list of upgraded packages, a new ones are highlighted by hyper link.
+</p></details>
 
 ### November, 2015
 
-***
+<details><summary>details</summary><p>
 
 MIPSEL, ARM5, ARM7 and x86 feeds was merged into one project — [Entware-ng](https://github.com/Entware-ng/Entware-ng). Further development of Entware will be continued there. 
 
@@ -48,10 +49,11 @@ This is a last changelog record here, it's the differences between Entware and E
 * [zope.interface 4.1.2-1](https://pypi.python.org/pypi/zope.interface).
 
 
+</p></details>
 
 ### September, 2015
 
-***
+<details><summary>details</summary><p>
 
 * accel-ppp 1.9.0-20150819-1,
 * alsa-lib 1.0.29-1,
@@ -135,10 +137,11 @@ This is a last changelog record here, it's the differences between Entware and E
 * zabbix-* 2.4.6-1,
 * zoneinfo-* 2015f-1.
 
+</p></details>
 
 ### July, 2015
 
-***
+<details><summary>details</summary><p>
 
 Past two months of OpenWrt [packages](https://github.com/openwrt/packages) feed development included.  All packages from abandoned [oldpackages](https://dev.openwrt.org/browser/packages) feed was updated, a toolchain libraries synced with [upstream](https://github.com/wl500g/toolchain). Bunch of unused libs and python packages deleted, some FTN and hardware specific soft (including FIDO soft suit, old USB relays utilities, etc) removed too.
 
@@ -361,9 +364,10 @@ Past two months of OpenWrt [packages](https://github.com/openwrt/packages) feed 
 * zerotier 1.0.3-1,
 * zoneinfo-* 2015e-1,
 * zope-interface 2.5.0-1a was deleted.
+</p></details>
 
 ### May, 2015
-***
+<details><summary>details</summary><p>
 
 * 3proxy 0.7.1.2-1,
 * asterisk18-chan-dongle 1.1-20150411-1,
@@ -396,9 +400,10 @@ Past two months of OpenWrt [packages](https://github.com/openwrt/packages) feed 
 * whois 5.2.8-1,
 * xupnpd 404-1a,
 * [zerotier 1.0.2-1](https://www.zerotier.com/).
+</p></details>
 
 ### April, 2015
-***
+<details><summary>details</summary><p>
 
 Python packages are heavily reworked, bunch of python related packages got modified dependencies. python-base, python-codecs, python-compiler, python-ctypes, python-db, python-decimal, python-distutils, python-email, python-light, python-logging, python-multiprocessing, python-pydoc, python-unittest, python-xml, python-yaml packages added. Python-bzip2, python-doc, python-expat, python-gzip, python-mini, python-shutil, pyyaml was deleted. This changes includes almost half of year of OpenWrt guys work.
 
@@ -491,9 +496,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * znc 1.4-3,
 * zoneinfo-* 2015c-1,
 * zope-interface 2.5.0-1a.
+</p></details>
 
 ### March, 2015
-***
+<details><summary>details</summary><p>
 
 * accel-ppp 1.9.0-20150305-1,
 * asterisk11-gui 2.1.0-rc1 was deleted,
@@ -511,9 +517,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * [pv 1.5.3-1](http://www.ivarch.com/programs/pv.shtml),
 * [strongswan-mod-kernel-libipsec 5.2.2-1a](https://wiki.strongswan.org/projects/strongswan/wiki/Kernel-libipsec),
 * stunnel 5.10-1.
+</p></details>
 
 ### February, 2015
-***
+<details><summary>details</summary><p>
 
 * accel-ppp 1.9.0-1,
 * angband 3.5.1-1,
@@ -660,9 +667,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * ziproxy 3.3.1-1,
 * zoneinfo 2015a-1.
 
+</p></details>
 
 ### December, 2014
-***
+<details><summary>details</summary><p>
 
 * [acl 20140812-1](http://linux.die.net/man/5/acl),
 * agetty 2.25.2-2,
@@ -746,9 +754,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * zabbix 2.4.2-1,
 * zoneinfo 2014j-2.
 
+</p></details>
 
 ### November, 2014
-***
+<details><summary>details</summary><p>
 
 * 3proxy 0.7.1.1-2, plugins added,
 * asterisk18-chan-dongle r42-1, 
@@ -768,9 +777,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * squeezelite 1.6.5-1,
 * whois 5.2.2-1.
 
+</p></details>
 
 ### October, 2014
-***
+<details><summary>details</summary><p>
 
 * aiccu 20070115-11,
 * alsa 1.0.28-1,
@@ -1002,9 +1012,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * znc 1.4-1 (+znc-mod-modules_online),
 * zsh 5.0.6-1.
 
+</p></details>
 
 ### September, 2014
-***
+<details><summary>details</summary><p>
 
 * 3proxy 0.7.1.1-1,
 * bfgminer 4.8.0-1,
@@ -1026,9 +1037,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * spdylay 1.3.1-1,
 * whois 5.2.0-1.
 
+</p></details>
 
 ### July, 2014
-***
+<details><summary>details</summary><p>
 
 * bfgminer 4.4.0-1,
 * bitforce-firmware-flash 4.4.0-1,
@@ -1045,9 +1057,10 @@ Python packages are heavily reworked, bunch of python related packages got modif
 * weave-minimal 1.5-1 was deleted,
 * whois 5.1.4-1.
 
+</p></details>
 
 ### June, 2014
-***
+<details><summary>details</summary><p>
 
 OpenWRT devs [moved](https://github.com/openwrt/packages) 40+ packages to Github and [dropped](https://dev.openwrt.org/changeset/41063/) other 1000+. Some packages on Github was (blindly!) updated which causes too many bugs. We have to skip our next monthly update to wait while this major changes will be finished. 
 
@@ -1083,9 +1096,10 @@ OpenWRT devs [moved](https://github.com/openwrt/packages) 40+ packages to Github
 * xpdf 3.04-1,
 * xupnpd 399-1.
 
+</p></details>
 
 ### May, 2014
-***
+<details><summary>details</summary><p>
 
 A new revision of toolchain with runtime fallback eventfd2->eventfd syscalls and other new features. Full changelog is [here](https://code.google.com/p/wl500g/source/list) (see r5310-r5447 changes).
 
@@ -1147,9 +1161,10 @@ A new revision of toolchain with runtime fallback eventfd2->eventfd syscalls and
 * wget 1.15-1,
 * xmail 1.27-1,
 * zabbix 2.2.2-1.
+</p></details>
 
 ### April, 2014
-***
+<details><summary>details</summary><p>
 
 A hude update. Project was moved to Github, binaries to [it's own hosting](http://entware.wl500g.info/binaries/). After `opkg update && opkg upgrade` package manager will be pointed to use new hosting. If you experienced some troubles with that, please refer [FAQ](https://github.com/Entware/entware/wiki/FAQ#q-where-is-all-packages-gone-only-a-dozen-are-available).
 
@@ -1260,9 +1275,10 @@ Opensips was deleted [in favor of kamailio](https://github.com/Entware/openwrt-t
 * zabbix 2.2.1-1,
 * zip 2.32-2,
 * zsh 5.0.2-2
+</p></details>
 
 ### March, 2014
-***
+<details><summary>details</summary><p>
 
 * [automatic 0.8.3](https://github.com/1100101/Automatic),
 * [avrdude 6.0.1](http://www.nongnu.org/avrdude/),
@@ -1289,9 +1305,10 @@ Opensips was deleted [in favor of kamailio](https://github.com/Entware/openwrt-t
 * [xawtv 3.103](https://www.kraxel.org/blog/linux/xawtv/),
 * [xl2tpd 1.3.1](https://www.xelerance.com/services/software/xl2tpd/),
 * [yamdi 1.9](http://yamdi.sourceforge.net/).
+</p></details>
 
 ### December, 2013
-***
+<details><summary>details</summary><p>
 
 Entware now available for Zyxel Keenetic I routers, where `/opt` folder was added.
 Tomato Shibby firmware now includes our installation script with no any Tomato-specified modifications.
@@ -1353,9 +1370,10 @@ Tomato Shibby firmware now includes our installation script with no any Tomato-s
 * whois 5.1.1,
 * xupnpd 395,
 * znc 1.2.
+</p></details>
 
 ### October, 2013
-***
+<details><summary>details</summary><p>
 
 * accel-ppp 1.8.0 last rev,
 * asterisk18 1.8.24,
@@ -1388,9 +1406,10 @@ Tomato Shibby firmware now includes our installation script with no any Tomato-s
 * zabbix 2.0.8.
 
 Packages with (*) mark will be keep updated only on releases, no more SVN/GIT revisions anymore.
+</p></details>
 
 ### September, 2013
-***
+<details><summary>details</summary><p>
 
 Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgrade`.
 
@@ -1443,9 +1462,10 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * [wmr-oregon](http://code.google.com/p/wmr/) 0.4-2013-01-23,
 * [wview](http://www.wviewweather.com/) 5.20.2,
 * [xpdf](http://www.foolabs.com/xpdf/) 3.03.
+</p></details>
 
 ### July, 2013
-***
+<details><summary>details</summary><p>
 
 * alsa 1.0.27.2,
 * asterisk18-chan-dongle r34,
@@ -1485,9 +1505,10 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * weave-minimal 0.22.0,
 * whois 5.0.26,
 * xupnpd r387.
+</p></details>
 
 ### May, 2013
-***
+<details><summary>details</summary><p>
 
 * aria2 1.17.1,
 * [BFGMiner](http://bfgminer.org/) 3.0.2,
@@ -1505,9 +1526,10 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * spdylay 1.0.0,
 * strongswan 5.0.4,
 * uqmi 20130510.
+</p></details>
 
 ### April, 2013
-***
+<details><summary>details</summary><p>
 
 * aria2 1.17.0,
 * [arpwatch](http://en.wikipedia.org/wiki/Arpwatch) 2.1a15,
@@ -1544,9 +1566,10 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * [uqmi](http://www.rutschle.net/tech/sslh.shtml) 20130305,
 * [weave-minimal](https://github.com/posativ/weave-minimal) 0.19.0,
 * whois 5.0.24.
+</p></details>
 
 ### Mart, 2013
-***
+<details><summary>details</summary><p>
 
 * aria2 1.16.5,
 * [bind-nslookup](http://en.wikipedia.org/wiki/Nslookup) 9.9.1-P3,
@@ -1573,9 +1596,10 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * valgrind 3.8.1,
 * whois 5.0.22,
 * xupnpd last rev.
+</p></details>
 
 ### February, 2013
-***
+<details><summary>details</summary><p>
 
 * [afpfs-ng](https://sites.google.com/site/alexthepuffin/home) 0.8.1,
 * [alsa-utils](http://www.alsa-project.org/main/index.php/Main_Page) 1.0.24.2 including ALSA mixer,
@@ -1606,9 +1630,10 @@ Toolchain is updated up to r5295, basic packages will be upgraded on `opkg upgra
 * transmission 2.77,
 * [tvheadend](https://tvheadend.org/) 3.5-20130222,
 * [udpxy](http://www.udpxy.com/) 1.0.21 with IPTV-stream recording utility.
+</p></details>
 
 ### January, 2013
-***
+<details><summary>details</summary><p>
 
 libjpeg was replaced by [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) fork. 
 Entware installation scripts now embedded into [asuswrt-merlin](https://github.com/RMerl/asuswrt-merlin) and [Padavan's RT-N56U](https://code.google.com/p/rt-n56u/) firmwares.
@@ -1652,9 +1677,10 @@ According to last year statistics, there is one new Entware installation by ever
 * ziproxy 3.3.0,
 * znc 1.0,
 * zsh 5.0.2.
+</p></details>
 
 ### December, 2012
-***
+<details><summary>details</summary><p>
 
 * aria2 1.16.0,
 * asterisk18-chan-dongle lasr rev.,
@@ -1676,9 +1702,10 @@ According to last year statistics, there is one new Entware installation by ever
 * tor 0.2.3.25,
 * xupnpd r358,
 * [xz utils](http://tukaani.org/xz/) 5.0.4.
+</p></details>
 
 ### November, 2012
-***
+<details><summary>details</summary><p>
 
 * accel-pppd 1.7.2,
 * angband 3.4.0,
@@ -1713,9 +1740,10 @@ According to last year statistics, there is one new Entware installation by ever
 * wget 1.14,
 * whois 5.0.20,
 * xupnpd r327.
+</p></details>
 
 ### October, 2012
-***
+<details><summary>details</summary><p>
 
 Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to lly, theMIROn and GCC dev community). New OpenSSL [patch](http://patchwork.openwrt.org/patch/2656/) for assembler acceleration on MIPS devices.
 * accel-pppd 1.7.2,
@@ -1760,9 +1788,10 @@ Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to
 * wide-dhcpv6 20080615,
 * whois 5.0.19,
 * xupnpd r317.
+</p></details>
 
 ### September, 2012
-***
+<details><summary>details</summary><p>
 
 * [asterisk-gui](https://wiki.asterisk.org/wiki/display/AST/Asterisk+GUI) 2.1.0-rc1,
 * [comgt](http://sourceforge.net/projects/comgt/) 0.32,
@@ -1806,9 +1835,10 @@ Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to
 * [unfs3](http://unfs3.sourceforge.net/) 0.9.22,
 * [usbreset](http://marc.info/?l=linux-usb-users&m=116827193506484&w=2) 0.2,
 * [znc](http://znc.in/) 0.206.
+</p></details>
 
 ### August, 2012
-***
+<details><summary>details</summary><p>
 
 * accel-pppd 1.7.1,
 * asciiio last rev.,
@@ -1828,9 +1858,10 @@ Sync with OpenWRT trunk (first Barrier Breaker commit). New GCC 4.6.3 (thanks to
 * transmission 2.61,
 * whois 5.0.18,
 * xupnpd last rev.
+</p></details>
 
 ### July, 2012
-***
+<details><summary>details</summary><p>
 
 Sync with OpenWRT trunk, over 350 packages was updated (zabbix, agetty, aria2, asterisk18, coreutils,
 e2fsprogs, git, libusb, lsof, nginx, shadow utils, tor, transmission and other). Our custom updates:
@@ -1844,9 +1875,10 @@ e2fsprogs, git, libusb, lsof, nginx, shadow utils, tor, transmission and other).
 * xupnpd r308.
 
 Compilation opt flag has changed from (-Os) to (-O2).
+</p></details>
 
 ### June, 2012
-***
+<details><summary>details</summary><p>
 
 * Sync with OpenWRT trunk (r32017).
 * Start/stop scripts added  for most packages.

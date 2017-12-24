@@ -2,8 +2,10 @@ This part is firmware-depended and requires telnet or SSH access in most cases.
 The goal is to mount /opt folder to some ext2/ext3 partition on external USB drive, which will be automatically mounted on every boot, so make sure one or more ext2/ext3 partition **is present** on drive before installation. 
 
 ### Asuswrt-merlin firmware
-There is [simple way](https://github.com/RMerl/asuswrt-merlin/wiki/Entware) to do it, just plug in USB storage with one or more ext2/ext3-formatted partition and type:
+There is [simple way](https://github.com/RMerl/asuswrt-merlin/wiki/Entware) to do it, just plug in USB storage with one or more ext2/ext3-formatted partition, copy the contents of the [entware-setup.sh](https://github.com/RMerl/asuswrt-merlin/blob/master/release/src/router/others/entware-setup.sh) to it or to the router, and then run:
+
 ```
+chmod +x entware-setup.sh
 entware-setup.sh
 ```
 This script covers whole Entware installation, including USB storage setup, no additional steps is needed.
